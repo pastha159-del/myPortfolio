@@ -4,6 +4,10 @@ Computer Science student at the University of Manitoba, with a minor in Statisti
 
 ## Projects
 
+### [Adaptive Traffic Signal Simulator](traffic-simulator/) · Java
+
+How long should a busy road keep a green light? I compared five timing settings in a discrete-event simulation. A two-unit extension cap improved average travel times on both roads in the course scenario. Longer extensions favoured side roads at the arterial road’s expense.
+
 ### [Checkout Lab](checkout-lab/) · JavaScript, Node.js
 
 Would a single checkout line shorten the longest waits? I compared two queue policies using the same 500 simulated visits at three staffing levels. With four cashiers, the 95th-percentile wait fell from 4.06 minutes to 3.34 minutes in this run.
