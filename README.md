@@ -1,29 +1,25 @@
-# Astha Patel
+![inbetweenLife · Astha Patel · Winnipeg, Manitoba](intro.svg)
 
-Computer Science student at the University of Manitoba, with a minor in Statistics. I expect to graduate in April 2028 and am looking for a Summer 2027 software development internship.
+# Hi, I’m Astha
 
-## Projects
+I study computer science and minor in statistics at the University of Manitoba. I’m looking for a **Summer 2027 software development internship** and expect to graduate in April 2028.
 
-### [Adaptive Traffic Signal Simulator](traffic-simulator/) · Java
+I named my personal site [inbetweenLife](index.html) for the stories between classes and shifts. It’s where I write about the people who raised me, the things I’m curious about and what it’s like to find my footing away from home.
 
-How long should a busy road keep a green light? I compared five timing settings in a discrete-event simulation. A two-unit extension cap improved average travel times on both roads in the course scenario. Longer extensions favoured side roads at the arterial road’s expense.
+## Two questions I’ve built software around
 
-### [Checkout Lab](checkout-lab/) · JavaScript, Node.js
+### [StudyTrack](studytrack/) &nbsp; · &nbsp; Java, Spring Boot, React, PostgreSQL
 
-Would a single checkout line shorten the longest waits? I compared two queue policies using the same 500 simulated visits at three staffing levels. With four cashiers, the 95th-percentile wait fell from 4.06 minutes to 3.34 minutes in this run.
+**Where does a final exam go when the date is still “TBA”?** A calendar alone loses it. StudyTrack keeps undated work on the course card, calculates weighted grades and lets students review deadlines suggested by a local language model.
 
-Run the simulation and seven tests from the repository root.
+[Read the design notes →](studytrack/README.md)
 
-```sh
-cd checkout-lab
-node simulator.js
-node --test
-```
+### [Adaptive Traffic Signal Simulator](traffic-simulator/) &nbsp; · &nbsp; Java
 
-### [StudyTrack](studytrack/) · Java, Spring Boot, React, PostgreSQL
+**When does a longer green light make traffic worse?** I replayed 54 trips through three intersections. A two-unit extension cap shortened average trips in both directions. At five units, the side road kept improving while the main road became slower than it was with fixed signals.
 
-I built a semester planner that keeps undated assessments visible and calculates weighted grades, including best-of groups. The project notes explain the grade calculations and how students review deadlines extracted by a local language model.
+[Explore the code and run the example →](traffic-simulator/)
 
-### [inbetweenLife](index.html) · HTML, CSS
+## Outside the classroom
 
-My personal site explores life as a student through short stories and photographs.
+I helped organize tech events as part of the **CSSA** team. I also volunteered on a **social committee**, helping people meet each other and make connections.

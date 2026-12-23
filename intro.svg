@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 210" width="1000" height="210">
+<rect width="1000" height="210" rx="16" fill="#192e36"/>
+<circle cx="810" cy="97" r="71" fill="#f5b49f"/>
+<path d="M525 210Q640 68 803 151T1000 74V210Z" fill="#548487"/>
+<path d="M575 210Q730 185 841 138T1000 146V210Z" fill="#30545c"/>
+<path d="M665 210Q850 166 977 184" stroke="#ffdfba" stroke-width="2" fill="none"/>
+<g fill="#ffdfba"><path d="M661 36l3 12 12 3-12 3-3 12-3-12-12-3 12-3zM931 24l2 9 9 2-9 2-2 9-2-9-9-2 9-2z"/><circle cx="693" cy="89" r="3"/><circle cx="902" cy="69" r="3"/></g>
+<text x="48" y="54" font-family="sans-serif" font-size="16" letter-spacing="4" fill="#fac5aa">INBETWEENLIFE</text>
+<text x="44" y="130" font-family="Georgia,serif" font-size="72" fill="#fff6eb">Astha Patel</text>
+<text x="48" y="174" font-family="sans-serif" font-size="20" fill="#bbd9d5">Winnipeg, Manitoba</text></svg>
