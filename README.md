@@ -1,10 +1,12 @@
-![inbetweenLife · Astha Patel · Winnipeg, Manitoba](intro.svg)
+![inbetweenLife · Astha Patel · Winnipeg, Manitoba](inBetweenLife/intro.svg)
 
 # Hi, I’m Astha
 
 I study computer science and minor in statistics at the University of Manitoba. I’m looking for a **Summer 2027 software development internship** and expect to graduate in April 2028.
 
-I named my personal site [inbetweenLife](index.html) for the stories between classes and shifts. It’s where I write about the people who raised me, the things I’m curious about and what it’s like to find my footing away from home.
+I named my personal site [inbetweenLife](inBetweenLife/) for the stories between classes and shifts. It’s where I write about the people who raised me, the things I’m curious about and what it’s like to find my footing away from home.
+
+**View the site** · [Download the complete HTML file](https://github.com/pastha159-del/myPortfolio/raw/refs/heads/main/inBetweenLife/index.html) and open it in a browser. All four sections and six photos work offline.
 
 ## Two questions I’ve built software around
 
